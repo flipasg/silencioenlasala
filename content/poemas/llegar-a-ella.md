@@ -10,26 +10,43 @@ tags:
 
 <pre>
 Alegrar una canción
+
 me parte en sismos,
+
 y susurro heridas
+
 mientras bailo.
 
-Garabateo ritmos fúnebres
+
+
+Garabateo ritmos,
+
 con un xilófono de esqueletos.
+
 Me veo seduciendo aves
+
 que cantan mis mentiras.
 
-​
+
 
 Cantan canarios.
+
 Me suenan a lavadoras,
+
 como camaleones
+
 en una cama con murciélagos.
+
+
 
 Ahí está.
 
+
+
 Llego a ella
+
 cuando bailo,
+
 cuando garabateo,
 cuando no quiero llegar.
 </pre>
